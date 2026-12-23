@@ -6,7 +6,7 @@
       "category": "Festival",
       "venue": "Pragati Maidan Exhibition Grounds",
       "city": "Delhi",
-      "eventDate": "2026-10-20T17:00",
+      "eventDate": "2027-10-20T17:00",
       "price": "300",
       "totalSeats": 10000,
       "availableSeats": 390,
@@ -14,5 +14,5 @@
       "isStatic": true,
       "userId": null,
       "createdAt": "2027-09-14T02:39:14.874Z",
-      "updatedAt": "2026-11-11T16:08:32.887Z"
+      "updatedAt": "2027-11-11T16:08:32.887Z"
     }]
