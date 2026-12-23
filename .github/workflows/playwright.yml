@@ -30,4 +30,4 @@ jobs:
       - name: Ensure browsers are installed
         run: mvn exec:java -e -D exec.mainClass=com.microsoft.playwright.CLI -D exec.args="install --with-deps"
       - name: Run tests
-        run: mvn test -Dtest=eventHub -Dbrowser=${{github.event.input.browser}}
+        run: mvn test -Dtest=eventHub -Dbrowser=${{input.browser}}
