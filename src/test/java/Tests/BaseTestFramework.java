@@ -38,7 +38,7 @@ public class BaseTestFramework {
             browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(true));
         }
         else if(bname.equals("firefox")){
-             browser = playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
+             browser = playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(true));
         }
         page= browser.newPage();
        // AssertionsTimeout.setDefaultTimeout(10000);
