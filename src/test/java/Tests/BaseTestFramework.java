@@ -34,7 +34,8 @@ public class BaseTestFramework {
 
         Playwright playwright = Playwright.create();
         if(bname.equals("chrome")) {
-             browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            // browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+            browser = playwright.chromium().launch();
         }
         else if(bname.equals("firefox")){
              browser = playwright.firefox().launch(new BrowserType.LaunchOptions().setHeadless(false));
