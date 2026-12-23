@@ -27,7 +27,7 @@ public class BaseTestFramework {
     @BeforeMethod
     public void basicSetup() throws IOException {
         Properties prop = new Properties();
-        FileInputStream fis = new FileInputStream("rc/test/java/externalFiles/GlobalProperties.properties");
+        FileInputStream fis = new FileInputStream("src/test/java/externalFiles/GlobalProperties.properties");
         prop.load(fis);
         String bname=prop.getProperty("browser");
         System.out.println(bname);
