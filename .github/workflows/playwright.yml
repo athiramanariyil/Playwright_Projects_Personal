@@ -14,8 +14,8 @@ workflow_dispatch:
           default: 'chrome'
           type: choice
           options:
-           -chrome
-           -firefox
+           - chrome
+           - firefox
 jobs:
   test:
     runs-on: ubuntu-latest
